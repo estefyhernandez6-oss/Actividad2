@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Proyecto Programación</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- 🔵 INICIO -->
+<section class="hero" id="inicio">
+    <h1>📘 Actividad 2 de Programación</h1>
+    <p>Autoaprendizaje • Interactivo • Colaborativo</p>
+
+    <a href="#programa" class="btn">🚀 Ir al Programa</a>
+</section>
+
+<!-- 🔥 NAVBAR -->
+<nav class="navbar">
+    <div class="logo">💻 Programación Estructurada y Visual</div>
+
+    <ul class="nav-links">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#datos">Datos</a></li>
+        <li><a href="#descripcion">Descripción</a></li>
+        <li><a href="#programa">Programa</a></li>
+    </ul>
+</nav>
+
+<!-- 👩‍💻 DATOS -->
+<section id="datos" class="card fade">
+    <h2>👩‍💻 Datos del Estudiante</h2>
+
+    <p><strong>Nombre:</strong> Katherinn Estefania Hernandez Arana</p>
+    <p><strong>Carrera:</strong> Desarrollo de Software</p>
+    <p><strong>Materia:</strong> Programación Estructurada y Visual</p>
+</section>
+
+<!-- 📌 DESCRIPCIÓN -->
+<section id="descripcion" class="card fade">
+
+    <h2>📌 Descripción de la Actividad</h2>
+
+    <p>
+        🔥 Autoaprendizaje: estudio individual, revisión documental y ejecución de tareas.
+    </p>
+
+    <p>
+        💡 Aprendizaje Interactivo: uso de diálogos, conferencias y análisis de casos.
+    </p>
+
+    <p>
+        🤝 Aprendizaje Colaborativo: uso de plataformas como Moodle, Teams y Google Classroom
+        para resolver problemas usando estructuras como if, for y while.
+    </p>
+
+    <hr>
+
+    <h3>💻 Trabajo Autónomo No. 03</h3>
+    <p>Verificar si un número es múltiplo de 5 usando el operador %.</p>
+
+    <h3>💻 Trabajo Autónomo No. 04</h3>
+    <p>Calcular factorial usando for y while para comparar estructuras de control.</p>
+
+    <h3>🔐 Clase Práctica No. 2</h3>
+    <p>
+        Sistema de cambio de clave con validación, comparación de contraseñas
+        y máximo 5 intentos antes de bloqueo del usuario.
+    </p>
+
+</section>
+
+<!-- 🔐 PROGRAMA -->
+<section id="programa" class="card fade">
+
+    <h2>🔐 Sistema de Cambio de Clave</h2>
+
+    <p class="alert">
+        🔐 Su clave ha caducado. Por favor, introduzca su nueva clave
+    </p>
+
+    <input type="text" id="nombre" placeholder="Nombre">
+    <input type="password" id="nueva" placeholder="Nueva clave">
+    <input type="password" id="confirmar" placeholder="Confirmar clave">
+
+    <button onclick="cambiarClave()" class="btn">🚀 Ejecutar Programa</button>
+
+    <h3 id="resultado">Resultado...</h3>
+    <p id="intentos">Intentos: 0 / 5</p>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>✨ Desarrollado por Katherinn Hernandez</p>
+    <p>Desarrollo de Software</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
